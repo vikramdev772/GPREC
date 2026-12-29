@@ -14,24 +14,12 @@
 let fruits = ["🥕", "🍏", "🍎", "🥭", "🍅", "🍑"];
 
 console.log("Original basket:", fruits.join(" "));
-
-
-
-
-
-
-
-// Initialize two pointers
-// TODO: Write your logic here
-
-
-
-
-
-
-
-
-
+let a,b;
+for(let i of fruits && fruits.indexOf(i)<=((fruits.length)/2)){
+  temp=fruits[fruits.indexOf(i)];
+  fruits[fruits.indexOf(i)]=fruits[fruits.length-fruits.indexOf(i)];
+  fruits[fruits.length-fruits.indexOf(i)]=temp;
+}
 console.log("Reversed basket:", fruits.join(" "));
 
 // Expected output: 🍑 🍅 🥭 🍎 🍏 🥕
